@@ -1,8 +1,6 @@
 # Dummy Systemd Service
 
-Project URL:
-https://roadmap.sh/projects/dummy-systemd-service
-
+Project URL: https://roadmap.sh/projects/dummy-systemd-service
 ## Overview
 
 This project demonstrates how to create and manage a custom systemd service on Linux.
